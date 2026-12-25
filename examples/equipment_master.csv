@@ -1,0 +1,4 @@
+SHOP_CODE,SHOP_DESC,EQPT_CODE,SUB_EQPT_CODE
+01,Example Materials,CONV-01,DRIVE
+01,Example Materials,CR-01,MOTOR
+02,Example Mill,MILL-01,HYD

@@ -1,0 +1,5 @@
+/data files for projects/
+*.log
+*.tmp
+__pycache__/
+.venv/
