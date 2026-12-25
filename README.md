@@ -2,6 +2,20 @@
 
 CDAS records equipment stoppages and summarizes downtime by shop, equipment, agency and duration. It runs on PHP and MySQL or MariaDB.
 
+## Screenshots
+
+These images come from the project report and show an earlier interface version.
+
+| Sign in | Dashboard |
+| --- | --- |
+| [![CDAS sign-in page](docs/screenshots/01-login.png)](docs/screenshots/01-login.png) | [![CDAS dashboard](docs/screenshots/02-dashboard.png)](docs/screenshots/02-dashboard.png) |
+| Delay entry | Reports and analysis |
+| [![Delay entry form](docs/screenshots/03-delay-entry.png)](docs/screenshots/03-delay-entry.png) | [![Delay reports](docs/screenshots/04-reports.png)](docs/screenshots/04-reports.png) |
+| User management | Edit user |
+| [![User management](docs/screenshots/06-user-management.png)](docs/screenshots/06-user-management.png) | [![Edit user form](docs/screenshots/07-edit-user.png)](docs/screenshots/07-edit-user.png) |
+
+The report uses the same image for its reports and analysis figures.
+
 ## Run locally
 
 1. Install XAMPP with PHP 8 and MySQL or MariaDB.
